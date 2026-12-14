@@ -1,0 +1,18 @@
+#include<iostream>
+using namespace std;
+int main(){
+	int arr[6];
+	cout<<" Enter array element : "<<endl;
+	for(int i=0; i<6; i++){
+		cin>>arr[i];
+	}
+	int smallest=arr[0];
+	int *ptr=&arr[0];
+	for(int i=0; i<6; i++){
+		 if(*ptr<smallest)
+		 smallest=*ptr;
+		 *ptr++;
+	}
+	cout<<"The smallest element in array is "<<smallest;
+	 return 0;
+}
